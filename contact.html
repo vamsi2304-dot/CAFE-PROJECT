@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | 🍵 Brew Haven Café</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="white">
+  <!-- ✅ Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="cafe.html"><b>🍵 Brew Haven Café</b></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="Outlet.html">Outlets</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+        <form class="d-flex">
+          <input class="form-control me-2" type="search" placeholder="🔍 Search" aria-label="Search">
+          <button class="btn btn-outline-success" type="submit" id="hos" style="background-color: blue; color: white;">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ✅ Contact Section -->
+  <section class="contact-section py-5">
+    <div class="container">
+      <h1 class="text-center mb-4">📞 Contact Us</h1>
+      <p class="text-center text-muted mb-5">We’d love to hear from you! Whether it’s feedback, questions, or just a hello — reach out to Brew Haven Café anytime.</p>
+
+      <div class="row">
+        <!-- Contact Info -->
+        <div class="col-md-5">
+          <h3>Get in Touch</h3>
+          <ul class="list-unstyled mt-3">
+            <li><strong>📍 Address:</strong> 123 Brew Street, Bean Town, Coffee City, 56789</li>
+            <li><strong>📞 Phone:</strong> +1 (555) 234-7890</li>
+            <li><strong>☎️ Alternate:</strong> +1 (555) 678-1234</li>
+            <li><strong>✉️ Email:</strong> support@brewhaven.com</li>
+            <li><strong>🕒 Hours:</strong> Mon–Sun: 8:00 AM – 10:00 PM</li>
+          </ul>
+          <p class="mt-4">Follow us on:
+            <a href="#">Instagram</a> |
+            <a href="#">Facebook</a> |
+            <a href="#">Twitter</a>
+          </p>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="col-md-7">
+          <h3>Send Us a Message</h3>
+          <form class="mt-3">
+            <div class="mb-3">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" class="form-control" id="subject" placeholder="What’s this about?" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="5" placeholder="Write your message..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-success">Send Message</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Google Map Embed -->
+      <div class="map mt-5">
+        <h3 class="text-center mb-3">📍 Find Us on the Map</h3>
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3650.936429880174!2d90.38426177598733!3d23.78498588722574!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b8bc7e319c71%3A0x73aa41b1ea54b29e!2sCoffee%20Shop!5e0!3m2!1sen!2sbd!4v1671784203421!5m2!1sen!2sbd"
+          width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ Footer -->
+  <footer class="bg-dark text-light text-center py-3 mt-5">
+    <p>&copy; 2025 Brew Haven Café | All Rights Reserved</p>
+    <p>📍 123 Brew Street, Bean Town, Coffee City | ✉️ support@brewhaven.com | ☎️ +1 (555) 234-7890</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
